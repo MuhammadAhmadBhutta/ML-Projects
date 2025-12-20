@@ -76,9 +76,12 @@ we made a sample prediction using the trained model.
 ## Model Saving
 we saved the trained model using joblib for future use.
 
-# like and subscribe!
+---
 
-# watch the more videos on data science & AI
-[Code with Bhutta G](www.youtube.com/@CODEWITHBHUTTAG)
+## like and subscribe
+
+### watch the more videos on data science & AI
+
+[Code with Bhutta G](https://www.youtube.com/@CODEWITHBHUTTAG)
 
 [AI & Data Science videos](https://youtube.com/playlist?list=PLYuotaueOE17B2JdVLWBn_GcAgBJcrY-i&si=hdDPkY0V4C1095FT)

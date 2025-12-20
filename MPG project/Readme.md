@@ -109,12 +109,11 @@ print(f"Predicted MPG: {prediction[0]:.2f}")
 This project is open source and available under the MIT License.
 
 ---
-Created with ❤️ using Python and Machine Learning
 
-# like this video and subscribe for more content! ok
+## like and subscribe
 
-`And here is the link of channel:`
-[Code with Bhutta G](www.youtube.com/@CODEWITHBHUTTAG)
+### watch the more videos on data science & AI
 
-`This is the link of playlist:`
+[Code with Bhutta G](https://www.youtube.com/@CODEWITHBHUTTAG)
+
 [AI & Data Science videos](https://youtube.com/playlist?list=PLYuotaueOE17B2JdVLWBn_GcAgBJcrY-i&si=hdDPkY0V4C1095FT)
